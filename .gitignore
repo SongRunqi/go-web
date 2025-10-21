@@ -4,6 +4,14 @@
 # JetBrains IDEs
 .idea/
 
+# Go binary files
+service/go-web
+service/go-web-server
+
+# SQLite database
+service/*.db
+*.db
+
 # chat-ui Vue project
 chat-ui/node_modules/
 chat-ui/dist/
